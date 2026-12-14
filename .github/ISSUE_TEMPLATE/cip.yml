@@ -1,0 +1,47 @@
+name: Creative Improvement Proposal (CIP)
+description: Propose a change to Creative Development
+title: "CIP: "
+labels: ["cip", "status: draft"]
+body:
+  - type: dropdown
+    id: circle
+    attributes:
+      label: Community Circle
+      options:
+        - Software & Components
+        - AI & Formal Verification
+        - Marketing & Storytelling
+        - Ecosystem & Open Commons
+        - Governance & Proposals
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What is wrong or missing today, and who does it affect?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: What should change? Be concrete.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and success criteria
+      description: How will we know it worked? Include numbers, tests, or receipts where you can.
+  - type: textarea
+    id: costs
+    attributes:
+      label: Costs and risks
+      description: Effort, compatibility, security, or cost concerns.
+  - type: input
+    id: receipt
+    attributes:
+      label: Desktop receipt hash (optional)
+      description: The SHA-256 receipt shown when you submitted from the Creative Development Desktop.
+      placeholder: sha256:...
